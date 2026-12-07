@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:24:08Z",
+  "generated_at": "2026-12-07T08:13:18Z",
   "version_preference": "rollout",
   "os_versions_verified": "2026-08-25",
   "source": {
@@ -19,14 +19,14 @@
   "channels": {
     "stable": {
       "versions": {
-        "windows": "158.0.8127.89",
-        "macos": "158.0.8127.89",
-        "linux": "158.0.8127.88",
-        "chromeos": "158.0.8127.98",
-        "android-phone": "158.0.8127.42",
-        "android-tablet": "158.0.8127.42",
-        "ios-phone": "158.0.8127.86",
-        "ios-tablet": "158.0.8127.86"
+        "windows": "158.0.8127.108",
+        "macos": "158.0.8127.108",
+        "linux": "158.0.8127.107",
+        "chromeos": "158.0.8127.123",
+        "android-phone": "158.0.8127.107",
+        "android-tablet": "158.0.8127.107",
+        "ios-phone": "159.0.8154.57",
+        "ios-tablet": "159.0.8154.57"
       },
       "environments": {
         "windows": {
@@ -36,7 +36,7 @@
           "os_version": "15.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "158.0.8127.89",
+          "chrome_version": "158.0.8127.108",
           "chrome_major": 158,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -51,7 +51,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"15.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.89\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.89\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.108\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.108\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -64,7 +64,7 @@
           "os_version": "26.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "158.0.8127.89",
+          "chrome_version": "158.0.8127.108",
           "chrome_major": 158,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -79,7 +79,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"26.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.89\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.89\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.108\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.108\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -92,7 +92,7 @@
           "os_version": "",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "158.0.8127.88",
+          "chrome_version": "158.0.8127.107",
           "chrome_major": 158,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -107,7 +107,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.88\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.88\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.107\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.107\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -120,7 +120,7 @@
           "os_version": "14541.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "158.0.8127.98",
+          "chrome_version": "158.0.8127.123",
           "chrome_major": 158,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
@@ -135,7 +135,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"14541.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.98\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.98\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.123\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.123\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -148,9 +148,9 @@
           "os_version": "16.0.0",
           "form_factor": "phone",
           "engine": "blink",
-          "chrome_version": "158.0.8127.42",
+          "chrome_version": "158.0.8127.107",
           "chrome_major": 158,
-          "rollout_fraction": 0.4975,
+          "rollout_fraction": 0.995,
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
           "client_hints": {
             "low_entropy": {
@@ -163,7 +163,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.42\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.42\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.107\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.107\"",
               "Sec-CH-UA-Form-Factors": "\"Mobile\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -176,9 +176,9 @@
           "os_version": "16.0.0",
           "form_factor": "tablet",
           "engine": "blink",
-          "chrome_version": "158.0.8127.42",
+          "chrome_version": "158.0.8127.107",
           "chrome_major": 158,
-          "rollout_fraction": 0.4975,
+          "rollout_fraction": 0.995,
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
@@ -191,7 +191,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.42\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.42\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"158.0.8127.107\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.107\"",
               "Sec-CH-UA-Form-Factors": "\"Tablet\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -204,10 +204,10 @@
           "os_version": "26.0",
           "form_factor": "phone",
           "engine": "webkit",
-          "chrome_version": "158.0.8127.86",
-          "chrome_major": 158,
+          "chrome_version": "159.0.8154.57",
+          "chrome_major": 159,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.57 Mobile/15E148 Safari/604.1",
           "client_hints": null
         },
         "ios-tablet": {
@@ -217,24 +217,24 @@
           "os_version": "26.0",
           "form_factor": "tablet",
           "engine": "webkit",
-          "chrome_version": "158.0.8127.86",
-          "chrome_major": 158,
+          "chrome_version": "159.0.8154.57",
+          "chrome_major": 159,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.57 Mobile/15E148 Safari/604.1",
           "client_hints": null
         }
       }
     },
     "beta": {
       "versions": {
-        "windows": "159.0.8154.33",
-        "macos": "159.0.8154.33",
-        "linux": "159.0.8154.33",
-        "chromeos": "159.0.8154.28",
-        "android-phone": "159.0.8154.33",
-        "android-tablet": "159.0.8154.33",
-        "ios-phone": "159.0.8154.17",
-        "ios-tablet": "159.0.8154.17"
+        "windows": "160.0.8195.7",
+        "macos": "160.0.8195.7",
+        "linux": "160.0.8195.7",
+        "chromeos": "159.0.8154.54",
+        "android-phone": "160.0.8195.6",
+        "android-tablet": "160.0.8195.6",
+        "ios-phone": "160.0.8195.5",
+        "ios-tablet": "160.0.8195.5"
       },
       "environments": {
         "windows": {
@@ -244,13 +244,13 @@
           "os_version": "15.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "159.0.8154.33",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.7",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Windows\""
             },
@@ -259,7 +259,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"15.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.33\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.33\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.7\", \"Google Chrome\";v=\"160.0.8195.7\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -272,13 +272,13 @@
           "os_version": "26.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "159.0.8154.33",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.7",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"macOS\""
             },
@@ -287,7 +287,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"26.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.33\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.33\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.7\", \"Google Chrome\";v=\"160.0.8195.7\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -300,13 +300,13 @@
           "os_version": "",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "159.0.8154.33",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.7",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Linux\""
             },
@@ -315,7 +315,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.33\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.33\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.7\", \"Google Chrome\";v=\"160.0.8195.7\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -328,7 +328,7 @@
           "os_version": "14541.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "159.0.8154.28",
+          "chrome_version": "159.0.8154.54",
           "chrome_major": 159,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -343,7 +343,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"14541.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.28\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.28\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.54\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.54\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -356,13 +356,13 @@
           "os_version": "16.0.0",
           "form_factor": "phone",
           "engine": "blink",
-          "chrome_version": "159.0.8154.33",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.6",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Mobile Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
               "Sec-CH-UA-Mobile": "?1",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -371,7 +371,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.33\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.33\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.6\", \"Google Chrome\";v=\"160.0.8195.6\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Mobile\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -384,13 +384,13 @@
           "os_version": "16.0.0",
           "form_factor": "tablet",
           "engine": "blink",
-          "chrome_version": "159.0.8154.33",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.6",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -399,7 +399,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"159.0.8154.33\", \"Not/A)Brand\";v=\"8.0.0.0\", \"Chromium\";v=\"159.0.8154.33\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.6\", \"Google Chrome\";v=\"160.0.8195.6\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Tablet\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -412,10 +412,10 @@
           "os_version": "26.0",
           "form_factor": "phone",
           "engine": "webkit",
-          "chrome_version": "159.0.8154.17",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.5",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.17 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.5 Mobile/15E148 Safari/604.1",
           "client_hints": null
         },
         "ios-tablet": {
@@ -425,24 +425,24 @@
           "os_version": "26.0",
           "form_factor": "tablet",
           "engine": "webkit",
-          "chrome_version": "159.0.8154.17",
-          "chrome_major": 159,
+          "chrome_version": "160.0.8195.5",
+          "chrome_major": 160,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/159.0.8154.17 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.5 Mobile/15E148 Safari/604.1",
           "client_hints": null
         }
       }
     },
     "dev": {
       "versions": {
-        "windows": "160.0.8171.0",
-        "macos": "160.0.8171.0",
-        "linux": "160.0.8171.0",
-        "chromeos": "160.0.8169.0",
-        "android-phone": "160.0.8171.0",
-        "android-tablet": "160.0.8171.0",
-        "ios-phone": "160.0.8171.1",
-        "ios-tablet": "160.0.8171.1"
+        "windows": "161.0.8198.0",
+        "macos": "161.0.8198.0",
+        "linux": "161.0.8198.0",
+        "chromeos": "160.0.8195.11",
+        "android-phone": "161.0.8198.0",
+        "android-tablet": "161.0.8198.0",
+        "ios-phone": "161.0.8198.1",
+        "ios-tablet": "161.0.8198.1"
       },
       "environments": {
         "windows": {
@@ -452,13 +452,13 @@
           "os_version": "15.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8171.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Windows\""
             },
@@ -467,7 +467,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"15.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8171.0\", \"Google Chrome\";v=\"160.0.8171.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8198.0\", \"Chromium\";v=\"161.0.8198.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -480,13 +480,13 @@
           "os_version": "26.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8171.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"macOS\""
             },
@@ -495,7 +495,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"26.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8171.0\", \"Google Chrome\";v=\"160.0.8171.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8198.0\", \"Chromium\";v=\"161.0.8198.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -508,13 +508,13 @@
           "os_version": "",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8171.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Linux\""
             },
@@ -523,7 +523,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8171.0\", \"Google Chrome\";v=\"160.0.8171.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8198.0\", \"Chromium\";v=\"161.0.8198.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -536,7 +536,7 @@
           "os_version": "14541.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8169.0",
+          "chrome_version": "160.0.8195.11",
           "chrome_major": 160,
           "rollout_fraction": 1.0,
           "user_agent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
@@ -551,7 +551,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"14541.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8169.0\", \"Google Chrome\";v=\"160.0.8169.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8195.11\", \"Google Chrome\";v=\"160.0.8195.11\", \"Not)A;Brand\";v=\"99.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -564,13 +564,13 @@
           "os_version": "16.0.0",
           "form_factor": "phone",
           "engine": "blink",
-          "chrome_version": "160.0.8171.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Mobile Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Mobile Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?1",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -579,7 +579,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8171.0\", \"Google Chrome\";v=\"160.0.8171.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8198.0\", \"Chromium\";v=\"161.0.8198.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Mobile\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -592,13 +592,13 @@
           "os_version": "16.0.0",
           "form_factor": "tablet",
           "engine": "blink",
-          "chrome_version": "160.0.8171.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -607,7 +607,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8171.0\", \"Google Chrome\";v=\"160.0.8171.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8198.0\", \"Chromium\";v=\"161.0.8198.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Tablet\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -620,10 +620,10 @@
           "os_version": "26.0",
           "form_factor": "phone",
           "engine": "webkit",
-          "chrome_version": "160.0.8171.1",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.1",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8171.1 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/161.0.8198.1 Mobile/15E148 Safari/604.1",
           "client_hints": null
         },
         "ios-tablet": {
@@ -633,24 +633,24 @@
           "os_version": "26.0",
           "form_factor": "tablet",
           "engine": "webkit",
-          "chrome_version": "160.0.8171.1",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8198.1",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8171.1 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/161.0.8198.1 Mobile/15E148 Safari/604.1",
           "client_hints": null
         }
       }
     },
     "canary": {
       "versions": {
-        "windows": "160.0.8192.0",
-        "macos": "160.0.8192.0",
-        "linux": "160.0.8192.0",
-        "chromeos": "160.0.8186.0",
-        "android-phone": "160.0.8193.0",
-        "android-tablet": "160.0.8193.0",
-        "ios-phone": "160.0.8193.1",
-        "ios-tablet": "160.0.8193.1"
+        "windows": "161.0.8206.0",
+        "macos": "161.0.8206.0",
+        "linux": "161.0.8205.0",
+        "chromeos": "161.0.8204.0",
+        "android-phone": "161.0.8206.0",
+        "android-tablet": "161.0.8206.0",
+        "ios-phone": "161.0.8206.1",
+        "ios-tablet": "161.0.8206.1"
       },
       "environments": {
         "windows": {
@@ -660,13 +660,13 @@
           "os_version": "15.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8192.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Windows\""
             },
@@ -675,7 +675,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"15.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8192.0\", \"Google Chrome\";v=\"160.0.8192.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8206.0\", \"Chromium\";v=\"161.0.8206.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -688,13 +688,13 @@
           "os_version": "26.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8192.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"macOS\""
             },
@@ -703,7 +703,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"26.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8192.0\", \"Google Chrome\";v=\"160.0.8192.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8206.0\", \"Chromium\";v=\"161.0.8206.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -716,13 +716,13 @@
           "os_version": "",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8192.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8205.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Linux\""
             },
@@ -731,7 +731,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8192.0\", \"Google Chrome\";v=\"160.0.8192.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8205.0\", \"Chromium\";v=\"161.0.8205.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -744,13 +744,13 @@
           "os_version": "14541.0.0",
           "form_factor": "desktop",
           "engine": "blink",
-          "chrome_version": "160.0.8186.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8204.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Chrome OS\""
             },
@@ -759,7 +759,7 @@
               "Sec-CH-UA-Bitness": "\"64\"",
               "Sec-CH-UA-Model": "\"\"",
               "Sec-CH-UA-Platform-Version": "\"14541.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8186.0\", \"Google Chrome\";v=\"160.0.8186.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8204.0\", \"Chromium\";v=\"161.0.8204.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Desktop\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -772,13 +772,13 @@
           "os_version": "16.0.0",
           "form_factor": "phone",
           "engine": "blink",
-          "chrome_version": "160.0.8193.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Mobile Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Mobile Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?1",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -787,7 +787,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8193.0\", \"Google Chrome\";v=\"160.0.8193.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8206.0\", \"Chromium\";v=\"161.0.8206.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Mobile\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -800,13 +800,13 @@
           "os_version": "16.0.0",
           "form_factor": "tablet",
           "engine": "blink",
-          "chrome_version": "160.0.8193.0",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.0",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36",
           "client_hints": {
             "low_entropy": {
-              "Sec-CH-UA": "\"Chromium\";v=\"160\", \"Google Chrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+              "Sec-CH-UA": "\"Google Chrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
               "Sec-CH-UA-Mobile": "?0",
               "Sec-CH-UA-Platform": "\"Android\""
             },
@@ -815,7 +815,7 @@
               "Sec-CH-UA-Bitness": "\"\"",
               "Sec-CH-UA-Model": "\"K\"",
               "Sec-CH-UA-Platform-Version": "\"16.0.0\"",
-              "Sec-CH-UA-Full-Version-List": "\"Chromium\";v=\"160.0.8193.0\", \"Google Chrome\";v=\"160.0.8193.0\", \"Not)A;Brand\";v=\"99.0.0.0\"",
+              "Sec-CH-UA-Full-Version-List": "\"Google Chrome\";v=\"161.0.8206.0\", \"Chromium\";v=\"161.0.8206.0\", \"Not;A=Brand\";v=\"24.0.0.0\"",
               "Sec-CH-UA-Form-Factors": "\"Tablet\"",
               "Sec-CH-UA-WoW64": "?0"
             }
@@ -828,10 +828,10 @@
           "os_version": "26.0",
           "form_factor": "phone",
           "engine": "webkit",
-          "chrome_version": "160.0.8193.1",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.1",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8193.1 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/161.0.8206.1 Mobile/15E148 Safari/604.1",
           "client_hints": null
         },
         "ios-tablet": {
@@ -841,10 +841,10 @@
           "os_version": "26.0",
           "form_factor": "tablet",
           "engine": "webkit",
-          "chrome_version": "160.0.8193.1",
-          "chrome_major": 160,
+          "chrome_version": "161.0.8206.1",
+          "chrome_major": 161,
           "rollout_fraction": 1.0,
-          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8193.1 Mobile/15E148 Safari/604.1",
+          "user_agent": "Mozilla/5.0 (iPad; CPU OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/161.0.8206.1 Mobile/15E148 Safari/604.1",
           "client_hints": null
         }
       }
